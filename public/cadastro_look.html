@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastrar Look - The Look</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="./assets/js/login.js"></script>
+</head>
+<body id="pagina-cadastro">
+
+  <header>
+    <div class="header-interno">
+      <div class="logo">
+        <h1>THE LOOK</h1>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#destaques">Looks</a>
+        <a href="index.html#todos">Categorias</a>
+        <a href="favoritos.html">Meus Favoritos</a>
+        <a href="visualizacao.html">Dashboard</a>
+      </nav>
+      <div class="header-acoes">
+        <div id="areaLogin" class="area-login"></div>
+        <a href="cadastro_look.html" id="linkCadastroHeader" class="btn-cadastro-header" style="display:none;">Cadastro</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container mt-4 mb-5">
+
+    <a href="index.html" class="btn-voltar">← Voltar para todos os looks</a>
+
+    <div class="secao-detalhe">
+      <h2 class="titulo-secao text-start" id="tituloFormulario">Cadastrar Novo Look</h2>
+
+      <div id="mensagemFeedback"></div>
+
+      <form id="formCadastroLook" class="form-cadastro">
+
+        <input type="hidden" id="lookId" value="">
+
+        <div class="row g-3">
+
+          <div class="col-12 col-md-6">
+            <label for="titulo" class="form-label">Título do look *</label>
+            <input type="text" class="form-control" id="titulo" required placeholder="Ex: Casual Verão">
+          </div>
+
+          <div class="col-12 col-md-6">
+            <label for="categoria" class="form-label">Categoria *</label>
+            <select class="form-select" id="categoria" required>
+              <option value="" selected disabled>Carregando categorias...</option>
+            </select>
+          </div>
+
+          <div class="col-12">
+            <label for="descricaoCurta" class="form-label">Descrição curta (aparece no card) *</label>
+            <input type="text" class="form-control" id="descricaoCurta" required maxlength="150" placeholder="Resumo de até 150 caracteres">
+          </div>
+
+          <div class="col-12">
+            <label for="descricaoCompleta" class="form-label">Descrição completa (aparece no detalhe) *</label>
+            <textarea class="form-control" id="descricaoCompleta" rows="4" required placeholder="Texto completo sobre o look"></textarea>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <label for="valor" class="form-label">Valor estimado (R$) *</label>
+            <input type="number" class="form-control" id="valor" required min="0" step="0.01" placeholder="Ex: 599.90">
+          </div>
+
+          <div class="col-12 col-md-6">
+            <label for="imagem" class="form-label">Caminho da imagem *</label>
+            <input type="text" class="form-control" id="imagem" required placeholder="img/nome-da-imagem.jpg">
+            <div class="form-text">A imagem precisa existir na pasta <code>public/img/</code>, com esse nome exato.</div>
+          </div>
+
+          <div class="col-12 col-md-8">
+            <label for="tags" class="form-label">Tags (separadas por vírgula)</label>
+            <input type="text" class="form-control" id="tags" placeholder="Ex: Casual, Verão, Praia">
+          </div>
+
+          <div class="col-12 col-md-4 d-flex align-items-center mt-4">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="destaque">
+              <label class="form-check-label" for="destaque">
+                Exibir no slider de destaques
+              </label>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mt-4 d-flex gap-2">
+          <button type="submit" class="btn btn-dark" id="botaoSubmit">Cadastrar Look</button>
+          <button type="reset" class="btn btn-outline-secondary">Limpar</button>
+        </div>
+
+      </form>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-interno">
+      <div class="footer-bloco">
+        <h3>The Look</h3>
+        <p>Seu guia de moda e estilo pessoal.</p>
+      </div>
+      <div class="footer-bloco">
+        <h3>Newsletter</h3>
+        <p>Receba novidades no seu e-mail:</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="seu@email.com">
+          <button>OK</button>
+        </div>
+      </div>
+      <div class="footer-bloco">
+        <h3>Redes Sociais</h3>
+        <div class="redes-sociais">
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-copy">THELOOK © 2026 — Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="cadastro.js"></script>
+</body>
+</html>

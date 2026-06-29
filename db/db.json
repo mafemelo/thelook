@@ -1,0 +1,619 @@
+{
+  "looks": [
+    {
+      "id": "1",
+      "titulo": "Casual Chique",
+      "descricaoCurta": "Camisa listrada, calça wide leg e tênis. Conforto para o dia a dia.",
+      "descricaoCompleta": "O look casual chique é perfeito para quem quer parecer bem vestido sem exagerar. A camisa listrada combina muito bem com a calça wide leg e o tênis branco deixa tudo mais leve. Dá pra usar no trabalho, num almoço ou num passeio.",
+      "categoria": "Casual",
+      "valor": 899.9,
+      "tags": [
+        "Sofisticado",
+        "Trabalho e passeio",
+        "Quiet Luxury"
+      ],
+      "destaque": true,
+      "imagem": "img/look1.jpg",
+      "estilo": "Sofisticado",
+      "ocasiao": "Trabalho e passeio",
+      "tendencia": "Quiet Luxury",
+      "combinacoes": "Calça + Camisa + Tênis",
+      "compras": [
+        {
+          "peca": "Camisa listrada",
+          "loja": "Zara",
+          "link": "https://www.zara.com/br/"
+        },
+        {
+          "peca": "Calça wide leg",
+          "loja": "Renner",
+          "link": "https://www.lojasrenner.com.br/"
+        },
+        {
+          "peca": "Tênis branco",
+          "loja": "Nike",
+          "link": "https://www.nike.com.br/"
+        },
+        {
+          "peca": "Bolsa shoulder bag",
+          "loja": "Arezzo",
+          "link": "https://www.arezzo.com.br/"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Camisa listrada",
+          "imagem": "img/look1-pt1.jpg"
+        },
+        {
+          "titulo": "Calça wide leg",
+          "imagem": "img/look1-pt2.jpg"
+        },
+        {
+          "titulo": "Tênis",
+          "imagem": "img/look1-pt3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Sporty Urbano",
+      "descricaoCurta": "Camiseta oversized, saia plissada e chunky sneaker.",
+      "descricaoCompleta": "Esse look mistura o conforto do esporte com o estilo da cidade. A camiseta branca grande combinada com a saia plissada e o tênis grandão fica muito bonito. A bolsa crossbody ajuda a completar o visual.",
+      "categoria": "Sporty",
+      "valor": 659.9,
+      "tags": [
+        "Ativo",
+        "Passeio casual",
+        "Athleisure"
+      ],
+      "destaque": true,
+      "imagem": "img/look2.jpg",
+      "estilo": "Ativo",
+      "ocasiao": "Passeio casual",
+      "tendencia": "Athleisure",
+      "combinacoes": "Camiseta + Saia + Tênis + Bolsa",
+      "compras": [
+        {
+          "peca": "Camiseta oversized",
+          "loja": "C&A",
+          "link": "https://www.cea.com.br/"
+        },
+        {
+          "peca": "Saia plissada",
+          "loja": "Zara",
+          "link": "https://www.zara.com/br/"
+        },
+        {
+          "peca": "Tênis chunky",
+          "loja": "Netshoes",
+          "link": "https://www.netshoes.com.br/"
+        },
+        {
+          "peca": "Bolsa crossbody",
+          "loja": "Riachuelo",
+          "link": "https://www.riachuelo.com.br/"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Bolsa crossbody",
+          "imagem": "img/look2-pt1.jpg"
+        },
+        {
+          "titulo": "Tênis chunky",
+          "imagem": "img/look2-pt2.jpg"
+        },
+        {
+          "titulo": "Camiseta oversized",
+          "imagem": "img/look2-pt3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Streetwear",
+      "descricaoCurta": "Moletom zip oversized, calça baggy preta lavada, Timberland e boné.",
+      "descricaoCompleta": "Esse look é puro streetwear sem filtro. O moletom zip cinza escuro oversized sobre camiseta branca, calça jeans baggy preta lavada e Timberland amarela formam uma combinação muito forte. O boné e as correntes fecham o visual com personalidade.",
+      "categoria": "Streetwear",
+      "valor": 889.9,
+      "tags": [
+        "Urban",
+        "Shows e lazer",
+        "Oversized 2025"
+      ],
+      "destaque": true,
+      "imagem": "img/stret.jpg",
+      "estilo": "Urban",
+      "ocasiao": "Shows e lazer",
+      "tendencia": "Oversized 2025",
+      "combinacoes": "Moletom + Calça Baggy + Bota + Boné",
+      "compras": [
+        {
+          "peca": "Moletom zip oversized",
+          "loja": "Renner",
+          "link": "https://www.lojasrenner.com.br/"
+        },
+        {
+          "peca": "Calça baggy jeans preta",
+          "loja": "C&A",
+          "link": "https://www.cea.com.br/"
+        },
+        {
+          "peca": "Timberland amarela",
+          "loja": "Centauro",
+          "link": "https://www.centauro.com.br/"
+        },
+        {
+          "peca": "Boné aba reta",
+          "loja": "Netshoes",
+          "link": "https://www.netshoes.com.br/"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Timberland",
+          "imagem": "img/look3-pt1.jpg"
+        },
+        {
+          "titulo": "Calça baggy",
+          "imagem": "img/look3-pt2.jpg"
+        },
+        {
+          "titulo": "Moletom zip",
+          "imagem": "img/look3-pt3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Minimalista",
+      "descricaoCurta": "Camisa oversized listrada, calça pantalona e tênis branco.",
+      "descricaoCompleta": "O estilo minimalista é sobre usar menos peças mas escolher bem. A camisa listrada azul com a calça pantalona preta e o tênis branco é uma combinação simples que funciona muito bem.",
+      "categoria": "Casual",
+      "valor": 709.9,
+      "tags": [
+        "Minimalista",
+        "Trabalho e passeio",
+        "Clean Girl"
+      ],
+      "destaque": false,
+      "imagem": "img/look4.jpg",
+      "estilo": "Minimalista",
+      "ocasiao": "Trabalho e passeio",
+      "tendencia": "Clean Girl",
+      "combinacoes": "Camisa + Calça Pantalona + Tênis + Óculos",
+      "compras": [
+        {
+          "peca": "Camisa listrada azul",
+          "loja": "Zara",
+          "link": "https://www.zara.com/br/"
+        },
+        {
+          "peca": "Calça pantalona preta",
+          "loja": "Renner",
+          "link": "https://www.lojasrenner.com.br/"
+        },
+        {
+          "peca": "Tênis branco clássico",
+          "loja": "Adidas",
+          "link": "https://www.adidas.com.br/"
+        },
+        {
+          "peca": "Acessórios minimalistas",
+          "loja": "Riachuelo",
+          "link": "https://www.riachuelo.com.br/"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Camisa listrada azul",
+          "imagem": "img/look4-pt1.jpg"
+        },
+        {
+          "titulo": "Tênis branco",
+          "imagem": "img/look4-pt2.jpg"
+        },
+        {
+          "titulo": "Calça pantalona",
+          "imagem": "img/look4-pt3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Alfaiataria",
+      "descricaoCurta": "Jaqueta de couro, gola alta e calça pantalona.",
+      "descricaoCompleta": "A alfaiataria é um estilo mais elegante e estruturado. A jaqueta de couro marrom com gola alta e calça pantalona de cintura alta formam um look muito bonito pra eventos e jantares. O boné e a bolsa pequena completam tudo.",
+      "categoria": "Alfaiataria",
+      "valor": 949.9,
+      "tags": [
+        "Elegante",
+        "Eventos e noite",
+        "Quiet Luxury"
+      ],
+      "destaque": false,
+      "imagem": "img/look5.jpg",
+      "estilo": "Elegante",
+      "ocasiao": "Eventos e noite",
+      "tendencia": "Quiet Luxury",
+      "combinacoes": "Jaqueta + Gola Alta + Calça + Mini Bag",
+      "compras": [
+        {
+          "peca": "Boné",
+          "loja": "Zara",
+          "link": "https://www.zara.com/br/"
+        },
+        {
+          "peca": "Jaqueta de Couro",
+          "loja": "C&A",
+          "link": "https://www.cea.com.br/"
+        },
+        {
+          "peca": "Calça pantalona",
+          "loja": "Farm",
+          "link": "https://www.farmrio.com.br/"
+        },
+        {
+          "peca": "Bolsa mini bag",
+          "loja": "Arezzo",
+          "link": "https://www.arezzo.com.br/"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Boné",
+          "imagem": "img/look5-pt1.jpg"
+        },
+        {
+          "titulo": "Jaqueta",
+          "imagem": "img/look5-pt2.jpg"
+        },
+        {
+          "titulo": "Tênis",
+          "imagem": "img/look5-pt3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "titulo": "Comfy Urbano",
+      "descricaoCurta": "Jaqueta fleece azul marinho, calça moletom wide leg cinza e tênis chunky branco.",
+      "descricaoCompleta": "Esse look prova que dá pra ser estiloso sem abrir mão do conforto. A jaqueta fleece azul marinho combina muito bem com a calça moletom wide leg cinza. O tênis chunky branco fecha o visual com um toque moderno.",
+      "categoria": "Comfy",
+      "valor": 789.9,
+      "tags": [
+        "Relaxed",
+        "Dia a dia e passeio",
+        "Cozy Aesthetic"
+      ],
+      "destaque": false,
+      "imagem": "img/comfy.jpg",
+      "estilo": "Relaxed",
+      "ocasiao": "Dia a dia e passeio",
+      "tendencia": "Cozy Aesthetic",
+      "combinacoes": "Jaqueta Fleece + Moletom + Tênis Chunky",
+      "compras": [
+        {
+          "peca": "Jaqueta fleece azul",
+          "loja": "The North Face",
+          "link": "https://www.thenorthface.com.br/"
+        },
+        {
+          "peca": "Calça moletom wide leg",
+          "loja": "Renner",
+          "link": "https://www.lojasrenner.com.br/"
+        },
+        {
+          "peca": "Tênis chunky branco",
+          "loja": "New Balance",
+          "link": "https://www.newbalance.com.br/"
+        },
+        {
+          "peca": "Camiseta interna",
+          "loja": "C&A",
+          "link": "https://www.cea.com.br/"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Jaqueta",
+          "imagem": "img/look6-pt1.jpg"
+        },
+        {
+          "titulo": "Calça moletom",
+          "imagem": "img/look6-pt2.jpg"
+        },
+        {
+          "titulo": "Tênis",
+          "imagem": "img/look6-pt3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "titulo": "Boho Chic",
+      "descricaoCurta": "Vestido longo estampado, sandália rasteira e chapéu de palha.",
+      "descricaoCompleta": "O boho chic é sobre liberdade e textura. O vestido longo estampado flui bem com a sandália rasteira e o chapéu de palha. A bolsa franjada e os acessórios dourados completam um visual perfeito pra festivais e dias de praia.",
+      "categoria": "Boho",
+      "valor": 519.9,
+      "tags": [
+        "Despojado",
+        "Praia e festival",
+        "Boho Revival"
+      ],
+      "destaque": false,
+      "imagem": "img/look2.jpg",
+      "estilo": "Despojado",
+      "ocasiao": "Praia e festival",
+      "tendencia": "Boho Revival",
+      "combinacoes": "Vestido + Sandália + Chapéu + Bolsa Franjada",
+      "compras": [
+        {
+          "peca": "Vestido longo estampado",
+          "loja": "Farm",
+          "link": "https://www.farmrio.com.br/"
+        },
+        {
+          "peca": "Sandália rasteira",
+          "loja": "Dafiti",
+          "link": "https://www.dafiti.com.br/"
+        },
+        {
+          "peca": "Chapéu de palha",
+          "loja": "Amaro",
+          "link": "https://www.amaro.com/"
+        },
+        {
+          "peca": "Bolsa franjada",
+          "loja": "Arezzo",
+          "link": "https://www.arezzo.com.br/"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Vestido estampado",
+          "imagem": "img/look2-pt1.jpg"
+        },
+        {
+          "titulo": "Chapéu de palha",
+          "imagem": "img/look2-pt2.jpg"
+        },
+        {
+          "titulo": "Bolsa franjada",
+          "imagem": "img/look2-pt3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "titulo": "Office Power",
+      "descricaoCurta": "Blazer estruturado, calça reta e scarpin para o ambiente corporativo.",
+      "descricaoCompleta": "O office power é o look de quem domina a reunião antes de entrar na sala. O blazer estruturado com a calça reta de alfaiataria e o scarpin transmitem autoridade sem perder a elegância. A bolsa estruturada fecha o visual executivo.",
+      "categoria": "Social",
+      "valor": 1289.9,
+      "tags": [
+        "Executivo",
+        "Trabalho formal",
+        "Power Dressing"
+      ],
+      "destaque": true,
+      "imagem": "img/look5.jpg",
+      "estilo": "Executivo",
+      "ocasiao": "Trabalho formal",
+      "tendencia": "Power Dressing",
+      "combinacoes": "Blazer + Calça Reta + Scarpin + Bolsa",
+      "compras": [
+        {
+          "peca": "Blazer estruturado",
+          "loja": "Zara",
+          "link": "https://www.zara.com/br/"
+        },
+        {
+          "peca": "Calça reta alfaiataria",
+          "loja": "Farm",
+          "link": "https://www.farmrio.com.br/"
+        },
+        {
+          "peca": "Scarpin clássico",
+          "loja": "Arezzo",
+          "link": "https://www.arezzo.com.br/"
+        },
+        {
+          "peca": "Bolsa estruturada",
+          "loja": "Schutz",
+          "link": "https://www.schutz.com.br/"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Blazer estruturado",
+          "imagem": "img/look5-pt1.jpg"
+        },
+        {
+          "titulo": "Scarpin",
+          "imagem": "img/look5-pt2.jpg"
+        },
+        {
+          "titulo": "Bolsa estruturada",
+          "imagem": "img/look5-pt3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "titulo": "Praia Resort",
+      "descricaoCurta": "Saída de praia leve, biquíni e chapéu para dias de sol.",
+      "descricaoCompleta": "O resort wear é pensado pra viagens e dias de praia. A saída de praia leve sobre o biquíni, o chapéu de palha e a rasteirinha formam uma combinação confortável e estilosa pra qualquer destino tropical.",
+      "categoria": "Resort",
+      "valor": 429.9,
+      "tags": [
+        "Leve",
+        "Praia e viagem",
+        "Resort Wear"
+      ],
+      "destaque": false,
+      "imagem": "img/look4.jpg",
+      "estilo": "Leve",
+      "ocasiao": "Praia e viagem",
+      "tendencia": "Resort Wear",
+      "combinacoes": "Saída de Praia + Biquíni + Chapéu + Rasteirinha",
+      "compras": [
+        {
+          "peca": "Saída de praia",
+          "loja": "Amaro",
+          "link": "https://www.amaro.com/"
+        },
+        {
+          "peca": "Biquíni",
+          "loja": "Lupo",
+          "link": "https://www.lupo.com.br/"
+        },
+        {
+          "peca": "Chapéu de palha",
+          "loja": "Dafiti",
+          "link": "https://www.dafiti.com.br/"
+        },
+        {
+          "peca": "Rasteirinha",
+          "loja": "Havaianas",
+          "link": "https://www.havaianas.com.br/"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Saída de praia",
+          "imagem": "img/look4-pt1.jpg"
+        },
+        {
+          "titulo": "Chapéu",
+          "imagem": "img/look4-pt2.jpg"
+        },
+        {
+          "titulo": "Rasteirinha",
+          "imagem": "img/look4-pt3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "titulo": "Festa Glamm",
+      "descricaoCurta": "Vestido de paetês, sandália de tiras e clutch para eventos noturnos.",
+      "descricaoCompleta": "O festa glam é pra brilhar literalmente. O vestido de paetês com a sandália de tiras finas e a clutch metalizada formam um visual marcante pra festas e eventos noturnos. Brincos statement completam a produção.",
+      "categoria": "Festa",
+      "valor": 979.9,
+      "tags": [
+        "Glamouroso",
+        "Festas e eventos noturnos",
+        "Disco Revival"
+      ],
+      "destaque": true,
+      "imagem": "img/comfy.jpg",
+      "estilo": "Glamouroso",
+      "ocasiao": "Festas e eventos noturnos",
+      "tendencia": "Disco Revival",
+      "combinacoes": "Vestido de Paetês + Sandália + Clutch + Brincos",
+      "compras": [
+        {
+          "peca": "Vestido de paetês",
+          "loja": "Le Lis Blanc",
+          "link": "https://www.lelisblanc.com.br/"
+        },
+        {
+          "peca": "Sandália de tiras",
+          "loja": "Schutz",
+          "link": "https://www.schutz.com.br/"
+        },
+        {
+          "peca": "Clutch metalizada",
+          "loja": "Arezzo",
+          "link": "https://www.arezzo.com.br/"
+        },
+        {
+          "peca": "Brincos statement",
+          "loja": "Riachuelo",
+          "link": "https://www.riachuelo.com.br/"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Vestido de paetês",
+          "imagem": "img/look6-pt1.jpg"
+        },
+        {
+          "titulo": "Clutch",
+          "imagem": "img/look6-pt2.jpg"
+        },
+        {
+          "titulo": "Sandália",
+          "imagem": "img/look6-pt3.jpg"
+        }
+      ]
+    }
+  ],
+  "categorias": [
+    {
+      "id": "1",
+      "nome": "Casual"
+    },
+    {
+      "id": "2",
+      "nome": "Sporty"
+    },
+    {
+      "id": "3",
+      "nome": "Streetwear"
+    },
+    {
+      "id": "4",
+      "nome": "Alfaiataria"
+    },
+    {
+      "id": "5",
+      "nome": "Comfy"
+    },
+    {
+      "id": "6",
+      "nome": "Boho"
+    },
+    {
+      "id": "7",
+      "nome": "Social"
+    },
+    {
+      "id": "8",
+      "nome": "Resort"
+    },
+    {
+      "id": "9",
+      "nome": "Festa"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "Administrador",
+      "login": "admin",
+      "senha": "123",
+      "email": "admin@thelook.com",
+      "admin": true
+    },
+    {
+      "id": "2",
+      "nome": "Usuário Padrão",
+      "login": "user",
+      "senha": "123",
+      "email": "user@thelook.com",
+      "admin": false
+    },
+    {
+      "nome": "Maria Fernanda",
+      "login": "maria",
+      "email": "maria@gmail.com",
+      "senha": "123",
+      "admin": false,
+      "id": "4AbZtaQ9Kt0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

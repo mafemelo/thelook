@@ -1,0 +1,14 @@
+﻿{
+  "name": "the-look",
+  "version": "1.0.0",
+  "description": "The Look - plataforma de inspiracao de moda.",
+  "main": "db/db.json",
+  "scripts": {
+    "start": "json-server --watch db/db.json --port 3000"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "author": "Maria Fernanda Melo e Reis",
+  "license": "ISC"
+}
